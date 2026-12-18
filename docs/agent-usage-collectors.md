@@ -30,7 +30,7 @@ Where the code does not say, this page does not either.
 | `schemaVersion` | `1` |
 | `id`, `name` | Provider id (also the file name stem and the `assets/<id>.svg` lookup) and display name |
 | `updatedAt` | ISO 8601 UTC time |
-| `ready` | `false` means the panel skips the agent (not used on this machine) |
+| `ready` | An otherwise empty record with `ready: false` is skipped (`providerHasData` in `Main.qml`); any record with limits, accounts, a balance, or stats shows regardless. `ready: true` plus a `tierLabel` shows the agent before any numbers arrive |
 | `hasLocalStats`, `hasPromptStats` | Whether the stats below are real local history, and whether prompt counts are known |
 | `tierLabel` | Plan name |
 | `usageStatusText`, `authHelpText` | Why limits are not current, and what to do (shown as the info mark tooltip) |

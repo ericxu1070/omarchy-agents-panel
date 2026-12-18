@@ -32,6 +32,6 @@ Usage data comes from Omarchy's own `omarchy-agent-usage-update`, which is not i
 
 ## Do not
 
-- Do not edit the installed plugin copy under `~/.config/omarchy/plugins/`; work in a clone.
+- Test QML changes by reloading the live widget before pushing.
 - Do not hand-edit `LICENSE` copyright lines or add a provider id to `manifest.json` without a matching collector.
 - Do not put credentials or usage records in the repo.
